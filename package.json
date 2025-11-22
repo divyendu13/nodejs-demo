@@ -1,0 +1,23 @@
+{
+    "name": "nodejs-backend-demo",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+      "start": "node src/server.js",
+      "dev": "nodemon --watch src src/server.js",
+      "prisma:generate": "prisma generate",
+      "migrate": "prisma migrate dev --name init --preview-feature",
+      "test": "echo \"no tests yet\" && exit 0"
+    },
+    "dependencies": {
+      "express": "^4.18.2",
+      "ioredis": "^5.3.2",
+      "@prisma/client": "^5.0.0",
+      "prisma": "^5.0.0",
+      "jsonwebtoken": "^9.0.0"
+    },
+    "devDependencies": {
+      "nodemon": "^2.0.22"
+    }
+  }
+  
